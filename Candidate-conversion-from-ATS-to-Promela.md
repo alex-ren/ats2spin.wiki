@@ -1,0 +1,7 @@
+The files in the fold **scratch/conversion** are for demonstrating how models can be constructed in ATS and what the generated Promela models look like.
+
+**Promela.sats**
+This files contains declaration of primitives in ATS, which can be used in constructing models.
+
+**DP.dats**, **DP_dats.pml**
+DP.dats contains a proposed model in ATS of the well-known dining philosopher problem. DP_dats.pml is the corresponding model in Promela. Currently the content of DP_dats.pml is written manually. But in the future, most of the content should be generated from DP.dats via a tool. And only a small portion it is supposed to be manually constructed in Promela to facilitate the model directly constructed in ATS.
