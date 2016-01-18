@@ -9,7 +9,7 @@ This files contains declaration of primitives in ATS, which can be used in const
 DP.dats contains a proposed model in ATS of the well-known dining philosopher problem. `DP_dats.pml` is the corresponding model in Promela. Currently the content of `DP_dats.pml` is written manually. But in the future, most of the content should be generated from `DP.dats` via a tool. And only a small portion it is supposed to be manually constructed in Promela to facilitate the model directly constructed in ATS.
 
 To use SPIN to do a random simulation of the model, simply execute the following:
-```
+```shell
 >> spin DP_dats.pml
 ```
 
@@ -20,3 +20,6 @@ To use SPIN to do a verification, please execute the following commands:
 >> ./pan
 >> spin -t DP_dats.pml
 ```
+You can see from the output that 5 processes (philosophers) all block at the same line of code.
+
+Another way to do verification, which is relatively easier, is to use the GUI-based tool for SPIN, called iSpin. Open `DP_dats.pml` with iSpin, in the tab of `Verification`, click `Run`. You can see the output of the verification process in the pan in the lower right corner of the window. Switch to the tab `Simulate/Replay`, click `(Re)Run`, then you can see the trace leading to the expected deadlock.
