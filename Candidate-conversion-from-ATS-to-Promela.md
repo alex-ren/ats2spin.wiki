@@ -1,14 +1,22 @@
 The files in the fold `scratch/conversion` are for demonstrating how models can be constructed in ATS and what the generated Promela models look like.
 
-1. `Promela.sats`
+* `Promela.sats`
 
 This files contains declaration of primitives in ATS, which can be used in constructing models.
 
-2. `DP.dats`, `DP_dats.pml`
+* `DP.dats`, `DP_dats.pml`
 
 DP.dats contains a proposed model in ATS of the well-known dining philosopher problem. `DP_dats.pml` is the corresponding model in Promela. Currently the content of `DP_dats.pml` is written manually. But in the future, most of the content should be generated from `DP.dats` via a tool. And only a small portion it is supposed to be manually constructed in Promela to facilitate the model directly constructed in ATS.
 
-To use SPIN to do a random simulation of the model, simply execute the following
+To use SPIN to do a random simulation of the model, simply execute the following:
 ```
 spin DP_dats.pml
+```
+
+To use SPIN to do a verification, please execute the following commands:
+```shell
+>> spin -a DP_dats.pml
+>> gcc -o pan pan.c
+>> ./pan
+>> spin -t DP_dats.pml
 ```
