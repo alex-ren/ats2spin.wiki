@@ -10,7 +10,7 @@ DP.dats contains a proposed model in ATS of the well-known dining philosopher pr
 
 To use SPIN to do a random simulation of the model, simply execute the following:
 ```
-spin DP_dats.pml
+>> spin DP_dats.pml
 ```
 
 To use SPIN to do a verification, please execute the following commands:
