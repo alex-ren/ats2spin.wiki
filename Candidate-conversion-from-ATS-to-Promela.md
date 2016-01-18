@@ -25,4 +25,5 @@ You can see from the output that 5 processes (philosophers) all block at the sam
 Another way to do verification, which is relatively easier, is to use the GUI-based tool for SPIN, called iSpin. Open `DP_dats.pml` with iSpin, in the tab of `Verification`, click `Run`. You can see the output of the verification process in the pan in the lower right corner of the window. Switch to the tab `Simulate/Replay`, click `(Re)Run`, then you can see the trace leading to the expected deadlock.
 
 * `Peterson.dats`, `Peterson_dats.pml`
+
 `Peterson.dats` contains a proposed model in ATS of the well-known solution for mutual exclusion problem, peterson's algorithm. `Peterson_dats.pml` is the corresponding model in Promela.
