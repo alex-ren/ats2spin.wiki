@@ -29,4 +29,5 @@ Another way to do verification, which is relatively easier, is to use the GUI-ba
 `Peterson.dats` contains a proposed model in ATS of the well-known solution for mutual exclusion problem, peterson's algorithm. `Peterson_dats.pml` is the corresponding model in Promela.
 
 * `prime_chan.pml`
+
 `prime_chan.pml` contains a model for the sieve algorithm for generating prime numbers. The original ATS code is from https://github.com/steinwaywhw/nepls-15-demo/blob/master/simplesession.dats, which is for demonstrating the application of session types in ATS. It's difficult to translate the code to Promela in a straight forward way. Thus I wrote `prime_chan.pml`. I am working on a model in ATS which can be translated to `prime_chan.pml` in an automatic way.
