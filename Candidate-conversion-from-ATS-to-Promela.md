@@ -1,6 +1,6 @@
-The files in the fold `scratch/conversion` are for demonstrating how models can be constructed in ATS and what the generated Promela models look like.
+The files in the fold [`scratch/conversion`](https://github.com/alex-ren/ats2spin/tree/master/scratch/conversion) are for demonstrating how models can be constructed in ATS and what the generated Promela models look like.
 
-* [`Promela.sats`](https://github.com/alex-ren/ats2spin/blob/master/scratch/conversion/Promela.sats)
+* `Promela.sats`
 
 This files contains declaration of primitives in ATS, which can be used in constructing models.
 
